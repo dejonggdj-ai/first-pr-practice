@@ -1,6 +1,6 @@
 # First PR Practice
 
-Dies ist ein kleines Uebungs-Repositroy, um den ersten Pull Request zu erstellen.
+Dies ist ein kleines Uebungs-Repository, um den ersten Pull Request zu erstellen.
 
 ## Ueber dieses Projekt
 
